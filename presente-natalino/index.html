@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10251e">
+  <meta name="description" content="Um presente feito com amor.">
+  <title>Para você, meu amor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <div class="magic-particles" aria-hidden="true"></div>
+  <div class="transition-curtain" aria-hidden="true"><span>✦</span></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+  <audio id="music" src="assets/musica/nossa-musica.mp3" loop preload="none"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Tocar música" title="Música">
+    <span class="music-icon">♫</span><span class="music-label">Música</span><span class="equalizer"><i></i><i></i><i></i></span>
+  </button>
+
+  <div class="scroll-progress" id="scrollProgress"><span></span></div>
+  <main>
+    <section class="intro" id="intro">
+      <div class="garland"><span>✦</span> <i></i> <span>✧</span> <i></i> <span>✦</span></div>
+      <div class="intro-content">
+        <p class="eyebrow fade-up">UM PEQUENO PRESENTE DE NATAL</p>
+        <div class="intro-star">✧</div>
+        <h1 class="intro-title fade-up delay-1">Tenho um presente<br><em>especial</em> para você.</h1>
+        <p class="intro-copy fade-up delay-2">Preparei cada detalhe pensando em nós.</p>
+        <button class="open-button fade-up delay-3" id="openGift"><span>Abrir meu presente</span><b>↗</b></button>
+        <p class="hint fade-up delay-3">com todo o meu amor <span>♡</span></p>
+        <div class="intro-sparkles" aria-hidden="true"><i>✧</i><i>·</i><i>✦</i><i>·</i><i>✧</i></div>
+      </div>
+      <div class="tree-scene" aria-hidden="true">
+        <div class="tree-glow"></div><div class="tree-star">✦</div>
+        <div class="tree tier-1"></div><div class="tree tier-2"></div><div class="tree tier-3"></div>
+        <div class="tree-trunk"></div>
+        <span class="ornament o1"></span><span class="ornament o2"></span><span class="ornament o3"></span><span class="ornament o4"></span>
+        <span class="tree-light l1"></span><span class="tree-light l2"></span><span class="tree-light l3"></span><span class="tree-light l4"></span>
+        <div class="gift gift-one"></div><div class="gift gift-two"></div>
+      </div>
+      <div class="scroll-note">ROLE PARA DESCOBRIR <span>↓</span></div>
+    </section>
+
+    <div class="site-content" id="siteContent">
+      <section class="welcome section-pad reveal">
+        <p class="eyebrow">NESTE NATAL, E EM TODOS OS OUTROS</p>
+        <h2>Meu lugar favorito<br>é <em>ao seu lado.</em></h2>
+        <div class="ornament-line"><span>✧</span></div>
+        <p class="lead">No meio de tantas luzes, presentes e desejos, existe uma coisa que continua sendo a mais bonita de todas: ter você na minha vida.</p>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"><span>✧</span><i></i><span>♡</span><i></i><span>✧</span></div>
+
+      <section class="memories section-pad" id="memories">
+        <div class="section-heading reveal">
+          <p class="eyebrow">PEQUENOS INSTANTES, GRANDES SENTIMENTOS</p>
+          <h2>Nossas <em>memórias</em></h2>
+          <p>Alguns momentos merecem ficar guardados para sempre.</p>
+        </div>
+        <div class="photo-grid" id="photoGrid">
+          <button class="photo-card photo-tall reveal" data-full="assets/fotos/foto-1.jpg" data-caption="Um dos meus dias favoritos.">
+            <img src="assets/fotos/foto-1.jpg" alt="Nossa primeira memória" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=900&q=85'">
+            <span class="photo-caption">Um dos meus dias favoritos.</span>
+          </button>
+          <button class="photo-card reveal" data-full="assets/fotos/foto-2.jpg" data-caption="Com você, tudo fica mais bonito.">
+            <img src="assets/fotos/foto-2.jpg" alt="Uma lembrança especial" onerror="this.src='https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=900&q=85'">
+            <span class="photo-caption">Com você, tudo fica mais bonito.</span>
+          </button>
+          <button class="photo-card reveal" data-full="assets/fotos/foto-3.jpg" data-caption="Mais uma história para contar.">
+            <img src="assets/fotos/foto-3.jpg" alt="Um momento nosso" onerror="this.src='https://images.unsplash.com/photo-1511895426328-dc8714191300?w=900&q=85'">
+            <span class="photo-caption">Mais uma história para contar.</span>
+          </button>
+          <button class="photo-card photo-wide reveal" data-full="assets/fotos/foto-4.jpg" data-caption="E que venham muitos outros momentos.">
+            <img src="assets/fotos/foto-4.jpg" alt="Mais uma memória" onerror="this.src='https://images.unsplash.com/photo-1516589091380-5d8e87df6999?w=1200&q=85'">
+            <span class="photo-caption">E que venham muitos outros momentos.</span>
+          </button>
+        </div>
+        <p class="gallery-note">✦ Substitua as fotos de exemplo pelas suas favoritas.</p>
+      </section>
+
+      <section class="letter-section section-pad">
+        <div class="letter-wrap reveal">
+          <div class="letter-top">✧ &nbsp; UMA CARTA PARA VOCÊ &nbsp; ✧</div>
+          <article class="letter">
+            <p class="script">Meu amor,</p>
+            <div id="letterText" class="letter-text">
+              Talvez eu não consiga colocar em palavras tudo o que você significa para mim, mas quero tentar. Desde que você chegou, os dias ganharam novos motivos para serem especiais. Seu sorriso virou um dos meus lugares preferidos, seu abraço é onde encontro paz e cada lembrança nossa é um pedacinho da felicidade que construímos.
+
+              Neste Natal, eu não queria te entregar apenas um presente. Queria te lembrar do quanto você é importante, do quanto admiro a pessoa que você é e de como sou feliz por dividir a vida com você.
+
+              Obrigado por cada risada, cada carinho, cada conversa e até pelos momentos simples que, ao seu lado, se tornam inesquecíveis. Que a gente continue escolhendo um ao outro, criando histórias e encontrando motivos para sorrir.
+
+              Eu te amo. Hoje, neste Natal e em todos os dias que ainda virão.
+            </div>
+            <p class="script signature">Com amor, sempre. ♡</p>
+          </article>
+          <div class="letter-bottom">FEITO COM AMOR, ESPECIALMENTE PARA VOCÊ</div>
+        </div>
+      </section>
+
+      <section class="timeline-section section-pad">
+        <div class="section-heading reveal">
+          <p class="eyebrow">CADA CAPÍTULO É UM PRESENTE</p>
+          <h2>A nossa <em>história</em></h2>
+          <p>E ainda temos tantas páginas bonitas para escrever.</p>
+        </div>
+        <div class="timeline" id="timeline">
+          <article class="timeline-item reveal"><div class="timeline-dot">♡</div><div class="timeline-card"><span class="timeline-date">O COMEÇO</span><h3>Quando tudo começou</h3><p>O dia em que nossos caminhos se encontraram e uma história linda começou a nascer.</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-dot">✧</div><div class="timeline-card"><span class="timeline-date">UMA LEMBRANÇA</span><h3>Nosso momento especial</h3><p>Tem momentos que parecem simples, mas ficam guardados no coração para sempre.</p></div></article>
+          <article class="timeline-item reveal"><div class="timeline-dot">♡</div><div class="timeline-card"><span class="timeline-date">DAQUI EM DIANTE</span><h3>Todos os próximos capítulos</h3><p>Quero viver muitos Natais, viagens, planos e domingos preguiçosos com você.</p></div></article>
+        </div>
+      </section>
+
+      <section class="final-section section-pad">
+        <div class="final-stars">✧　✦　✧</div>
+        <p class="eyebrow reveal">MEU DESEJO PARA NÓS</p>
+        <h2 class="reveal">Entre todas as luzes que iluminam o Natal,<br><em>você continua sendo a minha favorita.</em></h2>
+        <p class="final-message reveal">Que nunca nos faltem amor, cumplicidade, motivos para sorrir e sonhos para realizar lado a lado.</p>
+        <button class="heart-burst" id="heartBurst" aria-label="Enviar um coração" title="Toque para espalhar carinho">♡</button>
+        <p class="christmas-signoff reveal">Feliz Natal, meu amor.</p>
+        <p class="signoff-small reveal">Que esse seja apenas mais um dos muitos Natais que ainda vamos viver juntos.</p>
+        <div class="final-footer">COM TODO O MEU AMOR <span>✦</span></div>
+      </section>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">×</button>
+    <img id="lightboxImage" src="" alt="Fotografia ampliada">
+    <p id="lightboxCaption"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
