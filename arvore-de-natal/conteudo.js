@@ -7,18 +7,18 @@ window.CONTEUDO = {
 
   /* ---------- BOLAS DA ÁRVORE (até 12) ---------- */
   bolas: [
-    { foto: "assets/fotos/bola-01.jpg", titulo: "O começo",            frase: "Aqui que começou a melhor fase da minha vida." },
-    { foto: "assets/fotos/bola-02.jpg", titulo: "Primeiro dia conhecendo o sogro",   frase: "Aqui eu já sabia que você era a menina certa." },
-    { foto: "assets/fotos/bola-03.jpg", titulo: "Seu sorriso",         frase: "Uma das coisas que mais gosto em você, ele ilumina meus dias." },
-    { foto: "assets/fotos/bola-04.jpg", titulo: "Aquele passeio",      frase: "Um encontro simples que virou uma lembrança tão boa." },
-    { foto: "assets/fotos/bola-05.jpg", titulo: "Nós dois",            frase: "Do nosso jeitinho." },
-    { foto: "assets/fotos/bola-06.jpg", titulo: "Momentos especiais ao seu lado",             frase: "Você foi a peça que faltava para deixar esses momentos perfeitos." },
-    { foto: "assets/fotos/bola-07.jpg", titulo: "Nossa viagem",        frase: "Com você qualquer lugar é bom." },
-    { foto: "assets/fotos/bola-08.jpg", titulo: "Bebidinhas",          frase: "Ficar locao de kisuco também é amor." },
-    { foto: "assets/fotos/bola-09.jpg", titulo: "Dia de preguiça",     frase: "Meu lugar preferido é estar com você." },
-    { foto: "assets/fotos/bola-10.jpg", titulo: "Orgulho",             frase: "Eu amo ver você conquistando o mundo." },
-    { foto: "assets/fotos/bola-11.jpg", titulo: "Saudade",         frase: "Até quando você acabou de ir embora..." },
-    { foto: "assets/fotos/bola-12.jpg", titulo: "O que vem aí",        frase: "Muitos Natais juntos. (E um beijo bem lindo de você, pra você)" },
+    { foto: "assets/fotos/bola-01.jpeg", titulo: "O começo",            frase: "Aqui que começou a melhor fase da minha vida." },
+    { foto: "assets/fotos/bola-02.jpeg", titulo: "Primeiro dia conhecendo o sogro",   frase: "Aqui eu já sabia que você era a menina certa." },
+    { foto: "assets/fotos/bola-03.jpeg", titulo: "Seu sorriso",         frase: "Uma das coisas que mais gosto em você, ele ilumina meus dias." },
+    { foto: "assets/fotos/bola-04.jpeg", titulo: "Aquele passeio",      frase: "Um encontro simples que virou uma lembrança tão boa." },
+    { foto: "assets/fotos/bola-05.jpeg", titulo: "Nós dois",            frase: "Do nosso jeitinho." },
+    { foto: "assets/fotos/bola-06.jpeg", titulo: "Momentos especiais ao seu lado",             frase: "Você foi a peça que faltava para deixar esses momentos perfeitos." },
+    { foto: "assets/fotos/bola-07.jpeg", titulo: "Nossa viagem",        frase: "Com você qualquer lugar é bom." },
+    { foto: "assets/fotos/bola-08.jpeg", titulo: "Bebidinhas",          frase: "Ficar locao de kisuco também é amor." },
+    { foto: "assets/fotos/bola-09.jpeg", titulo: "Dia de preguiça",     frase: "Meu lugar preferido é estar com você." },
+    { foto: "assets/fotos/bola-10.jpeg", titulo: "Orgulho",             frase: "Eu amo ver você conquistando o mundo." },
+    { foto: "assets/fotos/bola-11.jpeg", titulo: "Saudade",         frase: "Até quando você acabou de ir embora..." },
+    { foto: "assets/fotos/bola-12.jpeg", titulo: "O que vem aí",        frase: "Muitos Natais juntos. (E um beijo bem lindo de você, pra você)" },
   ],
 
   /* ---------- PRESENTES EMBAIXO DA ÁRVORE (1 a 5) ----------
