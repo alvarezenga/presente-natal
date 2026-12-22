@@ -27,7 +27,7 @@ window.CONTEUDO = {
      Se quiser uma foto no presente, adicione: foto: "assets/fotos/arquivo.jpg" */
   presentes: [
     { tipo: "bilhete",  texto: "Você deixa meus dias muito mais felizes." },
-    { tipo: "vale",     texto: "Vale um sushi do master, (desculpa mo, infelizmente é oq ta dando pra pagar kkkkkkkkkkk mas eu sei que vc vai ficar feliz com um sushizinho" },
+    { tipo: "vale",     texto: "Vale um sushi do master, (desculpa mo, infelizmente é oq ta dando pra pagar kkkkkkkkkkk mas eu sei que vc vai ficar feliz com um sushizinho)" },
     { tipo: "pista",    texto: "O próximo tem uma coisa que eu quero cumprir. Pra sempre.", leva: 4 },
     { tipo: "promessa", texto: "Prometo continuar escolhendo você, também nos dias difíceis." },
     { tipo: "vale",     texto: "Vale um dia inteiro de cinema em casa e cafuné." },
