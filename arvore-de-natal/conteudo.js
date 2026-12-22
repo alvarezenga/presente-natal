@@ -3,7 +3,7 @@
 window.CONTEUDO = {
   nomes: ["Breno", "Mariana"],
   inicioDoNamoro: "2023-06-12",        // ANO-MÊS-DIA (coloque a data certa!). "" esconde o contador
-  musica: "assets/musica/nossa-musica.mp3",
+  musica: "assets/nossa-musica.mp3",
 
   /* ---------- BOLAS DA ÁRVORE (até 12) ---------- */
   bolas: [
