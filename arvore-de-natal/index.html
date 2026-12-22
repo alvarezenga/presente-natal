@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a1230">
+  <title>Nossa árvore de Natal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="neve" aria-hidden="true"></canvas>
+  <main>
+    <header>
+      <h1 id="nomes"></h1>
+      <p id="tempo"></p>
+    </header>
+
+    <div id="palco">
+      <div id="desenho" aria-hidden="true"></div>
+      <button id="estrela" type="button" aria-label="Acender a árvore">★</button>
+      <div id="bolas"></div>
+      <div id="presentes"></div>
+    </div>
+
+    <p id="aviso" aria-live="polite">Toque na estrela para acender a árvore ✨</p>
+  </main>
+
+  <button id="som" type="button" hidden aria-label="Pausar música">♫</button>
+  <audio id="audio" loop preload="auto"></audio>
+
+  <dialog id="janela">
+    <button class="fechar" type="button" aria-label="Fechar">×</button>
+    <div id="miolo"></div>
+  </dialog>
+
+  <noscript><p style="text-align:center">Ative o JavaScript para ver a árvore.</p></noscript>
+  <script src="conteudo.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

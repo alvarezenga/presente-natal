@@ -1,0 +1,22 @@
+NOSSA ÁRVORE DE NATAL
+=====================
+Extraia o ZIP e dê dois cliques em index.html.
+
+COMO ELA USA: toca na estrela (acende a árvore e toca a música), toca nas
+bolas (fotos), nos presentes (bilhetes) e na estrela de novo (carta).
+
+FOTOS: substitua em assets/fotos, com o mesmo nome:
+  bola-01.jpg a bola-12.jpg   (rosto no centro: a bola recorta em círculo)
+  carta-01.jpg a carta-03.jpg
+Use JPG (converta .HEIC), de preferência com uns 1200 px.
+Menos fotos? Apague linhas de "bolas" no conteudo.js.
+
+TEXTOS, NOMES, DATA, BILHETES E CARTA: edite conteudo.js no Bloco de Notas.
+TROQUE A DATA do namoro, que está com um exemplo.
+
+MÚSICA: substitua assets/musica/nossa-musica.mp3.
+
+PUBLICAR DE GRAÇA (Netlify): crie conta em app.netlify.com, abra
+app.netlify.com/drop, arraste a pasta arvore-de-natal, troque o nome do
+projeto e confira o link em uma janela anônima (deve abrir sem login).
+Quem tiver o link consegue ver as fotos.
