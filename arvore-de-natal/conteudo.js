@@ -46,6 +46,6 @@ Quero que saiba que te amo com toda força do mundo, e, que mesmo com meus probl
 
 Eu te amo muito meu amor!
 `,
-    assinatura: "Com amor, Breno",
+    assinatura: "Com amor, Breno.",
   },
 };
